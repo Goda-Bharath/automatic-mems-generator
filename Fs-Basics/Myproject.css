@@ -1,0 +1,19 @@
+#ww{
+    color: rgb(73, 220, 24);
+    text-align: center;
+}
+#NewssImage{
+    width: 400px;
+    height: 450px;
+    border-radius: 25px;
+    box-shadow:5px 5px 5px 5px #19b2dc;
+    margin-left: 25rem;
+}
+.gen{
+    border-radius: 5px;
+    margin-left: 36rem;
+}
+.gen:hover{
+    color: rgb(0, 85, 255);
+
+}
