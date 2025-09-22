@@ -1,8 +1,3 @@
-a = "Goda"
-b = "{foodata}.map((fooddata)=> ({[{{{{{{}}}}}}]}))"
-c = a+b
-print(c)
-
 A = 4
 B = 1
 C = A+B
