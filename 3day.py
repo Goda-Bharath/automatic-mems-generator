@@ -87,7 +87,6 @@ else:
     print("Not vote")    
 
 
-
 fruites = ["Apple","banana","orange","cherry","mangao"]
 for u in fruites:
     print(u);
