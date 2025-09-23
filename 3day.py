@@ -210,5 +210,19 @@ print(my_set - my_set2)
 print(my_set2 - my_set)
 
 
+my_set1 = {1,2,3,4,5,3,3}
+my_set2 = {6,6,7,8,9}
+print(my_set1.difference(my_set2))
+print(my_set1)
+print(my_set2)
+
+my_set1 = {1,2,3,4,5,3,3}
+my_set2 = {6,6,7,8,9}
+print(my_set1.union(my_set2))
+
+
+
+
+
 
 

@@ -33,6 +33,10 @@ my_list2 = [3,4,2,2,1,1]
 print(id(My_list1))
 print(id(my_list2))
 
-
+my_set1 = {1,2,3,4,5,3,3}
+my_set2 = {6,6,7,8,9}
+print(my_set1.difference(my_set2))
+print(my_set1)
+print(my_set2)
 
 
